@@ -3,24 +3,29 @@ pagetitle: "John Quattrochi"
 description: "Associate Professor of Global Health at Georgetown University. Research on humanitarian assistance, WASH, conflict, and child survival, with a focus on the Democratic Republic of Congo."
 ---
 
-[John [Quattrochi]{.second}]{.giant}
+<h1 class="visually-hidden">John Quattrochi</h1>
 
-::: {.mast-bar}
-::: {}
-Associate Professor<br>
-Department of Global Health<br>
-Georgetown University<br>
-Washington, DC
+::: {.intro}
+::: {.intro-side}
+![](files/headshot.jpg){.headshot fig-alt="Portrait of John Quattrochi"}
+
+::: {.side-links}
+<a class="hot" href="mailto:john.quattrochi@georgetown.edu">Email</a>
+[CV (PDF)](files/cv_quattrochi.pdf)
+[Google Scholar](https://scholar.google.com/citations?user=8uYpvT4AAAAJ&hl=en)
+:::
 :::
 
-::: {}
+::: {.intro-text}
 ::: {.lede}
-I run field experiments on what helps people living through conflict, displacement, and fragility, mostly in the Democratic Republic of Congo.
+I am an Associate Professor of Global Health at [Georgetown University](https://www.georgetown.edu).
 :::
 
-::: {.mast-links}
-<a class="hot" href="mailto:john.quattrochi@georgetown.edu">Email</a>[CV (PDF)](files/cv_quattrochi.pdf)[Publications](research.qmd)[Google Scholar](https://scholar.google.com/citations?user=8uYpvT4AAAAJ&hl=en)
-:::
+My research focuses on interventions to improve the well-being of vulnerable populations affected by fragility, conflict, and violence, particularly in the Democratic Republic of Congo. I've studied cash-like vouchers; water, sanitation, and hygiene; social support; empowerment training; health infrastructure; public works programs; and Ebola and malaria.
+
+I partner with key international development actors including the World Bank, the United Nations Children's Fund (UNICEF), and Panzi Hospital, whose founder won the Nobel Peace Prize in 2018. I led a study of a humanitarian assistance program that was named one of the top three UNICEF-affiliated research projects in the world in 2019. My work has been funded by the National Institutes of Health (NIH), Innovations for Poverty Action (IPA), the International Initiative for Impact Evaluation (3ie), and the UK's Foreign, Commonwealth & Development Office (FCDO), and published in *PLOS Medicine*, *PNAS Nexus*, *BMJ Global Health*, and *World Development*, among other journals.
+
+Previously, I was a tenured Associate Professor of Public Health at Simmons University. I have a doctorate in Global Health & Population from Harvard University and a bachelor's in Economics from the University of Pennsylvania. I was a Fulbright scholar in Entebbe, Uganda and a Rotary Ambassadorial Scholar in Naples, Italy.
 :::
 :::
 
@@ -62,12 +67,6 @@ I run field experiments on what helps people living through conflict, displaceme
 :::
 
 [All publications](research.qmd){.btn-mono}
-
-## About
-
-I partner with the World Bank, UNICEF, and Panzi Hospital, whose founder won the 2018 Nobel Peace Prize. A study I led of a humanitarian assistance program was named one of the top three UNICEF-affiliated research projects worldwide in 2019. My work has been funded by the NIH, Innovations for Poverty Action, 3ie, and the UK's Department for International Development (now FCDO).
-
-Before Georgetown, I was a tenured Associate Professor of Public Health at Simmons University. I hold a doctorate in Global Health & Population from Harvard and a B.S. in Economics from Penn, and was a Fulbright scholar in Entebbe, Uganda and a Rotary Ambassadorial Scholar in Naples, Italy. [The longer version.](cv.qmd)
 
 ::: {.signal-block}
 Need to correct HIV-related bias in indirect estimates of under-5 mortality? [Use the app.](u5mr-bias.qmd)

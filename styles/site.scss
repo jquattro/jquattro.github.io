@@ -292,6 +292,49 @@ a.btn-mono:hover { background: var(--signal); color: var(--ink); }
 .mast-links a.hot { background: var(--signal); }
 .mast-links a.hot:hover { background: var(--ink); }
 
+// Home intro: photo + links left, bio right (same columns as the section grid)
+.intro {
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 1fr);
+  column-gap: 3rem;
+  margin-top: 2.75rem;
+}
+.intro-text .lede a { font-weight: 700; }
+.intro-side img.headshot, .intro-side .headshot img, .intro-side img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: var(--rule);
+}
+.intro-side figure, .intro-side p { margin: 0; }
+.side-links { margin-top: 0.9rem; }
+.side-links p { display: flex; flex-direction: column; }
+.side-links a {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  border: 2px solid var(--ink);
+  padding: 0.45rem 0.7rem;
+  margin-bottom: -2px;
+}
+.side-links a:hover { background: var(--ink); color: var(--paper); }
+.side-links a.hot { background: var(--signal); }
+.side-links a.hot:hover { background: var(--ink); }
+
+.intro-text .lede p {
+  font-size: clamp(1.6rem, 2.8vw, 2.35rem);
+  line-height: 1.12;
+  font-weight: 700;
+  font-variation-settings: "wdth" 80;
+  margin: 0 0 1.4rem;
+  max-width: 26ch;
+}
+.intro-text > p { font-size: 1.06rem; line-height: 1.6; max-width: 68ch; }
+
 // Numbered research themes
 .themes { counter-reset: theme; }
 .themes .theme {
@@ -332,7 +375,9 @@ a.btn-mono:hover { background: var(--signal); color: var(--ink); }
 // ---------- Small screens ----------
 @media (max-width: 860px) {
   #quarto-content > main.content, #title-block-header { padding: 0 18px; }
-  main section.level2, .mast-bar { grid-template-columns: 1fr; }
+  main section.level2, .mast-bar, .intro { grid-template-columns: 1fr; }
+  .intro { margin-top: 1.5rem; }
+  .intro-side { max-width: 20rem; margin-bottom: 1.5rem; }
   main section.level2 > h2 { position: static; grid-row: auto; margin-bottom: 0.8rem; font-size: 1.8rem; }
   main section.level2 > :not(h2) { grid-column: 1; }
   main section.level3 { grid-template-columns: 1fr; }

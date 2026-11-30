@@ -10,6 +10,7 @@ website:
   description: "Global health, international development, and political economy: research on humanitarian assistance, WASH, conflict, and child survival."
   site-url: "https://jquattro.github.io"
   favicon: files/favicon.svg
+  image: files/headshot.jpg
   open-graph: true
   page-navigation: false
   search: false
