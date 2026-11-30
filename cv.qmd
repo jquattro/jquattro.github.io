@@ -112,7 +112,43 @@ My non-academic jobs along the way: community organizer, waiter, sandwich-maker,
 [What happens when you provide a big push to rural WASH in DR Congo? [Invited presentation, World Bank Africa LEADS workshop, Cape Town]{.sub}]{.what}
 :::
 
+## Student advising
+
+::: {.cv-row}
+[2024–]{.when}
+[PhD dissertation committee member for Bernard Owusu Agyare [Global Infectious Diseases (GLID), Georgetown University]{.sub}]{.what}
+:::
+
+::: {.cv-row}
+[2023–2026]{.when}
+[Academic advisor to all MS in Global Health students, as Program Director [Georgetown University]{.sub}]{.what}
+:::
+
+::: {.cv-row}
+[ ]{.when}
+[MSc thesis advisor for two students [Global Infectious Diseases (GLID), Georgetown University]{.sub}]{.what}
+:::
+
 ## Service
+
+### University
+
+::: {.cv-row}
+[2022–]{.when}
+[Admissions Committee, MS in Global Health [Georgetown University]{.sub}]{.what}
+:::
+
+::: {.cv-row}
+[2020–2022]{.when}
+[Interim Director, MPH in Health Equity [Simmons University]{.sub}]{.what}
+:::
+
+::: {.cv-row}
+[2017–2019]{.when}
+[Honor Board [Simmons University]{.sub}]{.what}
+:::
+
+### Professional
 
 - Strategic research advisor, [Research Initiative for Social Development](https://risd-drc.org/), Bukavu, DRC
 - Strategic research advisor, International Center for Advanced Research and Training (ICART), Panzi Hospital, Bukavu, DRC
