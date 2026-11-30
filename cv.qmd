@@ -154,7 +154,6 @@ My non-academic jobs along the way: community organizer, waiter, sandwich-maker,
 - Strategic research advisor, International Center for Advanced Research and Training (ICART), Panzi Hospital, Bukavu, DRC
 - Reviewer for *BMJ Global Health*, *Social Science & Medicine*, *World Development*, *PLOS Global Public Health*, *BMC Public Health*, *Globalization and Health*, *Population Health Metrics*, and others
 
-## Skills & languages
+## Languages
 
-**Software:** R, Stata, ArcGIS, Open Data Kit, SaTScan, GeoDa
-**Languages:** English (native), French (proficient), Italian (proficient), Spanish (basic)
+English (native), French (proficient), Italian (proficient), Spanish (basic)
