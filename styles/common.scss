@@ -1,0 +1,210 @@
+/*-- scss:defaults --*/
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-family: "Source Serif 4", Georgia, serif;
+$headings-font-weight: 600;
+$font-size-root: 17px;
+$line-height-base: 1.65;
+$border-radius: 0.5rem;
+$navbar-padding-y: 0.9rem;
+
+/*-- scss:rules --*/
+
+// ---------- Global ----------
+body { -webkit-font-smoothing: antialiased; }
+
+a { text-decoration: none; text-underline-offset: 0.18em; }
+a:hover { text-decoration: underline; }
+
+h1, h2, h3 { letter-spacing: -0.01em; }
+
+main h2 {
+  font-size: 1.55rem;
+  margin-top: 2.75rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--jq-rule);
+}
+main h3 {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--jq-muted);
+  margin-top: 2rem;
+}
+
+.navbar { border-bottom: 1px solid var(--jq-rule); }
+.navbar-brand .navbar-title {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+.navbar .nav-link { font-weight: 500; font-size: 0.95rem; }
+
+.nav-footer { border-top: 1px solid var(--jq-rule); font-size: 0.85rem; }
+
+.quarto-title-block .quarto-title h1.title {
+  font-size: 2.3rem;
+  margin-bottom: 0.25rem;
+}
+.quarto-title p.subtitle { color: var(--jq-muted); font-size: 1.05rem; }
+
+// ---------- Home: hero ----------
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  gap: 2.5rem;
+  align-items: start;
+  margin: 1.5rem 0 1rem;
+}
+.hero .eyebrow {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--jq-accent);
+  margin-bottom: 0.5rem;
+}
+.hero .hero-name {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(2.4rem, 6vw, 3.4rem);
+  font-weight: 700;
+  line-height: 1.05;
+  margin: 0 0 0.75rem;
+  border: none;
+}
+.hero .hero-role { font-size: 1.1rem; color: var(--jq-muted); margin-bottom: 1.25rem; }
+.hero .lead { font-size: 1.12rem; line-height: 1.7; }
+
+.hero-links { margin: 1.25rem 0 1.5rem; }
+.hero-links > p { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; }
+.hero-links a,
+a.btn-jq {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.95rem;
+  border: 1px solid var(--jq-rule);
+  border-radius: 999px;
+  background: var(--jq-card);
+  color: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.hero-links a:hover,
+a.btn-jq:hover {
+  border-color: var(--jq-accent);
+  color: var(--jq-accent);
+  text-decoration: none;
+}
+.hero-links a.primary {
+  background: var(--jq-accent);
+  border-color: var(--jq-accent);
+  color: #fff;
+}
+[data-bs-theme="dark"] .hero-links a.primary,
+.quarto-dark .hero-links a.primary { color: #10151b; }
+
+.glance {
+  background: var(--jq-card);
+  border: 1px solid var(--jq-rule);
+  border-radius: 0.75rem;
+  padding: 1.1rem 1.25rem;
+  font-size: 0.9rem;
+}
+.glance dl { margin: 0; }
+.glance dt {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--jq-muted);
+  margin-top: 0.8rem;
+}
+.glance dt:first-child { margin-top: 0; }
+.glance dd { margin: 0.15rem 0 0; }
+
+// ---------- Cards (research themes) ----------
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0 0.5rem;
+}
+.cards .card-jq {
+  background: var(--jq-card);
+  border: 1px solid var(--jq-rule);
+  border-top: 3px solid var(--jq-accent);
+  border-radius: 0.6rem;
+  padding: 1rem 1.1rem 0.9rem;
+}
+.cards .card-jq h4 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.08rem;
+  margin: 0 0 0.4rem;
+}
+.cards .card-jq p { font-size: 0.9rem; color: var(--jq-muted); margin: 0; line-height: 1.55; }
+
+// ---------- Publications ----------
+.pub {
+  position: relative;
+  padding: 0.85rem 0 0.95rem;
+  border-bottom: 1px dashed var(--jq-rule);
+}
+.pub:last-child { border-bottom: none; }
+.pub p { margin: 0; }
+.pub .pub-title {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.35;
+  display: block;
+  margin-bottom: 0.2rem;
+}
+.pub .pub-title a { color: inherit; font-weight: 600; }
+.pub .pub-title a:hover { color: var(--jq-accent); }
+.pub .pub-meta { font-size: 0.9rem; color: var(--jq-muted); }
+.pub .pub-meta strong { color: var(--bs-body-color); font-weight: 600; }
+.pub .pub-links { margin-top: 0.4rem; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.pub .pub-links a {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.15rem 0.55rem;
+  border-radius: 0.35rem;
+  background: var(--jq-accent-soft);
+  color: var(--jq-accent);
+}
+.pub .pub-links a:hover { text-decoration: none; filter: brightness(0.95); }
+.pub .pub-note { font-size: 0.85rem; color: var(--jq-warm); margin-top: 0.3rem; }
+
+// ---------- CV / timeline ----------
+.cv-row {
+  padding: 0.55rem 0;
+  border-bottom: 1px dashed var(--jq-rule);
+}
+.cv-row:has(+ :not(.cv-row)), .cv-row:last-child { border-bottom: none; }
+.cv-row > p {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  gap: 1rem;
+  margin: 0;
+}
+.cv-row .when { color: var(--jq-muted); font-variant-numeric: tabular-nums; font-size: 0.92rem; padding-top: 0.1rem; }
+.cv-row .what .sub { display: block; color: var(--jq-muted); font-size: 0.92rem; }
+
+.callout-jq {
+  background: var(--jq-accent-soft);
+  border-radius: 0.6rem;
+  padding: 1rem 1.25rem;
+  margin: 1.25rem 0;
+}
+.callout-jq p:last-child { margin-bottom: 0; }
+
+// ---------- Responsive ----------
+@media (max-width: 767.98px) {
+  .hero { grid-template-columns: 1fr; gap: 1.5rem; }
+  .cv-row > p { grid-template-columns: 1fr; gap: 0.1rem; }
+  .cards { grid-template-columns: 1fr; }
+}

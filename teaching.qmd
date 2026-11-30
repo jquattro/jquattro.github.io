@@ -1,0 +1,80 @@
+---
+title: "Teaching"
+subtitle: "I design and teach graduate courses in epidemiology, trial methods, and global health."
+---
+
+## Georgetown University
+
+::: {.pub}
+[Intermediate Epidemiology]{.pub-title}
+[Master of Global Infectious Diseases · Instructor and designer]{.pub-meta}
+:::
+
+::: {.pub}
+[Community-based Randomized Trials]{.pub-title}
+[Master of Epidemiology · Instructor and designer]{.pub-meta}
+:::
+
+::: {.pub}
+[Infectious Disease Epidemiology]{.pub-title}
+[Master of Global Infectious Diseases · Instructor and designer]{.pub-meta}
+:::
+
+::: {.pub}
+[Epidemiologic Methods]{.pub-title}
+[Master of Science in Global Health · Instructor and designer]{.pub-meta}
+:::
+
+## Simmons University
+
+::: {.pub}
+[Global Health & Political Economy]{.pub-title}
+[Master of Public Health · Instructor and designer]{.pub-meta}
+:::
+
+::: {.pub}
+[Epidemiology]{.pub-title}
+[Master of Public Health · Instructor and designer]{.pub-meta}
+:::
+
+::: {.pub}
+[Biostatistics]{.pub-title}
+[Master of Public Health · Instructor and designer]{.pub-meta}
+:::
+
+::: {.pub}
+[Introduction to Epidemiology]{.pub-title}
+[Undergraduate · Instructor and designer]{.pub-meta}
+:::
+
+::: {.pub}
+[Introductory Statistics]{.pub-title}
+[Undergraduate · Instructor and co-designer]{.pub-meta}
+:::
+
+::: {.pub}
+[Racism, Oppression, and Health]{.pub-title}
+[Three-day intensive short course, Master of Public Health · Co-instructor and co-designer]{.pub-meta}
+:::
+
+## Harvard University
+
+::: {.pub}
+[Political Economy of African Development]{.pub-title}
+[Sophomore tutorial, Department of Economics · Co-instructor and co-designer]{.pub-meta}
+:::
+
+::: {.pub}
+[Quantitative Analysis & Empirical Methods]{.pub-title}
+[Harvard Kennedy School · Teaching fellow]{.pub-meta}
+:::
+
+::: {.pub}
+[Case Studies in Global Health: Biosocial Perspectives]{.pub-title}
+[Department of Anthropology · Teaching fellow]{.pub-meta}
+:::
+
+::: {.pub}
+[Management of Community Health Centers; Business Plans for Public Health]{.pub-title}
+[Harvard School of Public Health · Teaching assistant]{.pub-meta}
+:::

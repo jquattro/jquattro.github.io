@@ -1,0 +1,144 @@
+---
+title: "Research"
+subtitle: "Publications and working papers. [Google Scholar](https://scholar.google.com/citations?user=8uYpvT4AAAAJ&hl=en) has citation counts."
+aliases:
+  - research/index.html
+---
+
+<!--
+HOW TO ADD A PAPER: copy one ::: {.pub} ... ::: block, paste it under the
+right year, and edit the title, authors, journal, and links. Put PDFs in
+the files/ folder and link them as files/your-file.pdf.
+-->
+
+## Working papers
+
+::: {.pub}
+[Indirect effects of humanitarian assistance: evidence from households hosting displaced persons in the Democratic Republic of Congo]{.pub-title}
+[**Quattrochi J**, van der Windt P, Voors M, Bisimwa G.]{.pub-meta}
+:::
+
+::: {.pub}
+[Violence and voting: evidence from the 2006, 2011, and 2018 presidential elections in the Democratic Republic of Congo]{.pub-title}
+[**Quattrochi J**.]{.pub-meta}
+:::
+
+## Journal articles
+
+### 2026
+
+::: {.pub}
+[[Temporary gains, lasting questions: experimental evidence on short- and medium-term impacts of public works in rural Egypt](https://doi.org/10.1086/744607)]{.pub-title}
+[Croke K, Mvukiyehe E, **Quattrochi J**. *Economic Development and Cultural Change*. Forthcoming.]{.pub-meta}
+[[DOI](https://doi.org/10.1086/744607)]{.pub-links}
+:::
+
+### 2025
+
+::: {.pub}
+[[Effects of a community-driven water, sanitation, and hygiene intervention on diarrhea, child growth, and local institutions: a cluster-randomized controlled trial in rural Democratic Republic of Congo](https://doi.org/10.1371/journal.pmed.1004524)]{.pub-title}
+[**Quattrochi J**, Coville A, Mvukiyehe E, Dohou CJ, Bokasola YL, Croke K. *PLOS Medicine* 22(3): e1004524.]{.pub-meta}
+[[Open access](https://doi.org/10.1371/journal.pmed.1004524)]{.pub-links}
+:::
+
+::: {.pub}
+[[Beyond emergency relief: the role of U.S. foreign health assistance amid growing displacement and climate change](https://doi.org/10.1371/journal.pgph.0005321)]{.pub-title}
+[Holtz TH, Hilmi L, Rao MM, et al., including **Quattrochi J**. *PLOS Global Public Health* 5(11): e0005321.]{.pub-meta}
+[[Open access](https://doi.org/10.1371/journal.pgph.0005321)]{.pub-links}
+:::
+
+### 2023
+
+::: {.pub}
+[[Impact of the 2018–2020 Democratic Republic of Congo Ebola epidemic on health system utilization and health outcomes](https://doi.org/10.29392/001c.88108)]{.pub-title}
+[**Quattrochi J**, Malemo LK, Niehuus R. *Journal of Global Health Reports* 7: e2023068.]{.pub-meta}
+[[Open access](https://doi.org/10.29392/001c.88108)]{.pub-links}
+:::
+
+### 2022
+
+::: {.pub}
+[[Cash-like vouchers improve psychological well-being of vulnerable and displaced persons fleeing armed conflict](https://doi.org/10.1093/pnasnexus/pgac101)]{.pub-title}
+[**Quattrochi J**, Bisimwa G, van der Windt P, Voors M. *PNAS Nexus* 1(3): pgac101.]{.pub-meta}
+[[Open access](https://doi.org/10.1093/pnasnexus/pgac101)]{.pub-links}
+:::
+
+::: {.pub}
+[[Effects of a community-driven water, sanitation, and hygiene programme on COVID-19 symptoms, vaccine acceptance and non-COVID illnesses: a cluster-randomised controlled trial in rural Democratic Republic of Congo](https://doi.org/10.1111/tmi.13799)]{.pub-title}
+[Croke K, Coville A, Mvukiyehe E, Bokasola YL, Dohou CJ, Andreottola M, Ghib LS, Zibika JP, **Quattrochi J**. *Tropical Medicine & International Health* 27(9): 795–802.]{.pub-meta}
+[[DOI](https://doi.org/10.1111/tmi.13799)]{.pub-links}
+:::
+
+### 2021
+
+::: {.pub}
+[[Effects of a community-driven water, sanitation and hygiene intervention on water and sanitation infrastructure, access, behaviour, and governance: a cluster-randomised controlled trial in rural Democratic Republic of Congo](https://doi.org/10.1136/bmjgh-2021-005030)]{.pub-title}
+[**Quattrochi J**, Coville A, Mvukiyehe E, Dohou CJ, Esu F, Cohen B, Bokasola YL, Croke K. *BMJ Global Health* 6(5): e005030.]{.pub-meta}
+[[Open access](https://doi.org/10.1136/bmjgh-2021-005030)]{.pub-links}
+:::
+
+### 2020
+
+::: {.pub}
+[[The effects of changes in distance to nearest health facility on under-5 mortality and health care utilization in rural Malawi, 1980–2000](https://doi.org/10.1186/s12913-020-05738-w)]{.pub-title}
+[**Quattrochi J**, Salomon JA, Hill K, Castro MC. *BMC Health Services Research* 20(1).]{.pub-meta}
+[[Open access](https://doi.org/10.1186/s12913-020-05738-w)]{.pub-links}
+:::
+
+::: {.pub}
+[[Contributions of experimental approaches to development and poverty alleviation: field experiments and humanitarian assistance](https://doi.org/10.1016/j.worlddev.2019.104830)]{.pub-title}
+[**Quattrochi J**, Aker JC, van der Windt P, Voors M. *World Development* 127: 104830.]{.pub-meta}
+[[DOI](https://doi.org/10.1016/j.worlddev.2019.104830) [PDF](files/quattrochi-aker-van-der-windt-voors-2020.pdf)]{.pub-links}
+:::
+
+### 2019
+
+::: {.pub}
+[[Measuring and correcting bias in indirect estimates of under-5 mortality in populations affected by HIV/AIDS: a simulation study](https://doi.org/10.1186/s12889-019-7780-3)]{.pub-title}
+[**Quattrochi J**, Salomon JA, Hill K, Castro MC. *BMC Public Health* 19(1): 1516.]{.pub-meta}
+[[Open access](https://doi.org/10.1186/s12889-019-7780-3) [Web app](u5mr-bias.qmd)]{.pub-links}
+:::
+
+::: {.pub}
+[[Effects of an empowerment program for survivors of sexual violence on attitudes and beliefs: evidence from the Democratic Republic of Congo](https://doi.org/10.1186/s12939-019-1049-4)]{.pub-title}
+[**Quattrochi J**, Biaba R, Nordås R, Østby G, Alldén S, Cikara A, Namegabe E, Amisi C. *International Journal for Equity in Health* 18(1): 149.]{.pub-meta}
+[[Open access](https://doi.org/10.1186/s12939-019-1049-4)]{.pub-links}
+:::
+
+### 2018
+
+::: {.pub}
+[[The impact of support programmes for survivors of sexual violence: micro-level evidence from eastern Democratic Republic of Congo](https://doi.org/10.1080/13623699.2018.1541625)]{.pub-title}
+[Amisi C, Biaba R, Cikara A, Østby G, Nordås R, Rustad S, **Quattrochi J**. *Medicine, Conflict and Survival* 34(3): 201–223.]{.pub-meta}
+[[DOI](https://doi.org/10.1080/13623699.2018.1541625) [Washington Post](https://www.washingtonpost.com/news/monkey-cage/wp/2018/12/10/the-2018-nobel-peace-prize-is-about-helping-the-survivors-of-sexual-violence/)]{.pub-links}
+:::
+
+### 2015
+
+::: {.pub}
+[[Spatial analysis of under-5 mortality and potential risk factors in the Basse Health and Demographic Surveillance System, the Gambia](https://doi.org/10.1111/tmi.12490)]{.pub-title}
+[**Quattrochi J**, Jasseh M, Mackenzie G, Castro MC. *Tropical Medicine & International Health* 20(7): 941–951.]{.pub-meta}
+[[Open access](https://doi.org/10.1111/tmi.12490)]{.pub-links}
+:::
+
+## Earlier work in ecology and biology
+
+::: {.pub}
+[[Niche width collapse in a resilient top predator following ecosystem fragmentation](https://doi.org/10.1111/j.1461-0248.2007.01087.x)]{.pub-title}
+[Layman CA, **Quattrochi J**, Peyer CM, Allgeier JE. *Ecology Letters* 10: 937–944, 2007.]{.pub-meta}
+:::
+
+::: {.pub}
+[[Getting to the fat of the matter: models, methods and assumptions for dealing with lipids in stable isotope analyses](https://doi.org/10.1007/s00442-006-0630-x)]{.pub-title}
+[Post DM, Layman CA, Arrington DA, Takimoto G, **Quattrochi J**, Montaña CG. *Oecologia* 152: 179–189, 2007.]{.pub-meta}
+:::
+
+::: {.pub}
+[[Calorie restriction and late-onset calorie restriction extend lifespan but do not alter protein storage in female grasshoppers](https://doi.org/10.1016/j.mad.2006.09.003)]{.pub-title}
+[Hatle JD, Wells SM, Fuller LE, Allen IC, Gordy LJ, Melnyk S, **Quattrochi J**. *Mechanisms of Ageing and Development* 127(12): 883–891, 2006.]{.pub-meta}
+:::
+
+::: {.pub}
+[Calorie restriction enhances longevity without altering hemolymph protein or lipid storage in female grasshoppers]{.pub-title}
+[Hatle JD, Wells SM, Allen IC, Fuller LE, Melnyk S, **Quattrochi J**. *Integrative and Comparative Biology* 45(6): 1142, 2005 (abstract).]{.pub-meta}
+:::

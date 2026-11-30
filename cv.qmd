@@ -1,0 +1,124 @@
+---
+title: "Bio & CV"
+aliases:
+  - bio-cv/index.html
+---
+
+[<i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> Download full CV (PDF)](files/cv_quattrochi.pdf){.btn-jq}
+
+## How I got here
+
+From kindergarten through 12th grade, I attended public schools in five American states (VA, WA, MA, CA, SC). I graduated with a B.S. in economics from the Wharton School at the University of Pennsylvania and then studied ecology and evolutionary biology for a year at the University of Naples Federico II as a Rotary Foundation Ambassadorial Scholar. Unsure whether more schooling was right for me, I managed an aquatic ecology lab for a year at Florida International University, looking at how food webs respond to human impacts. Then, wanting to apply ecology to global health, I spent a year studying malaria mosquito ecology at the Uganda Virus Research Institute in Entebbe as a Fulbright Fellow.
+
+For my doctorate at the Harvard School of Public Health, Department of Global Health & Population, I wrote my dissertation on child mortality in sub-Saharan Africa, during which time I lived for six months in The Gambia. I then lived in Bukavu, DR Congo for a year as a research fellow in development economics for Wageningen University (Netherlands). I have returned regularly since, first as a research fellow with Panzi Hospital, then as a faculty member at Simmons University, where I earned tenure, and now at Georgetown.
+
+My non-academic jobs along the way: community organizer, waiter, sandwich-maker, barista, landscaper, newspaper delivery, camp counselor, and tutor.
+
+## Appointments
+
+::: {.cv-row}
+[2026–]{.when}
+[**Associate Professor (tenure-line)**, Department of Global Health, Georgetown University [Director, MS in Global Health (2023–)]{.sub}]{.what}
+:::
+
+::: {.cv-row}
+[2022–2025]{.when}
+[**Associate Teaching Professor**, Department of Global Health, Georgetown University]{.what}
+:::
+
+::: {.cv-row}
+[2016–2022]{.when}
+[**Assistant Professor**, then tenured, Department of Public Health, Simmons University [Interim Director, MPH in Health Equity (2020–2022)]{.sub}]{.what}
+:::
+
+::: {.cv-row}
+[2015–2016]{.when}
+[**Research Fellow**, International Center for Advanced Research and Training, Panzi Hospital, Bukavu, DRC]{.what}
+:::
+
+::: {.cv-row}
+[2014–2015]{.when}
+[**Research Fellow**, Development Economics Group, Wageningen University [Based in Bukavu, DRC]{.sub}]{.what}
+:::
+
+## Education
+
+::: {.cv-row}
+[2008–2014]{.when}
+[**Sc.D., Global Health & Population**, Harvard School of Public Health]{.what}
+:::
+
+::: {.cv-row}
+[2007–2008]{.when}
+[**Fulbright Student Grantee**, Uganda Virus Research Institute, Entebbe]{.what}
+:::
+
+::: {.cv-row}
+[2005–2006]{.when}
+[**Rotary Ambassadorial Scholar**, Ecology & Evolutionary Biology, University of Naples Federico II]{.what}
+:::
+
+::: {.cv-row}
+[2000–2004]{.when}
+[**B.S., Economics**, The Wharton School, University of Pennsylvania]{.what}
+:::
+
+## Selected grants & awards
+
+::: {.cv-row}
+[2018–2022]{.when}
+[**Co-PI**, Community-driven WASH cluster-randomized trial in rural DRC [UK Foreign, Commonwealth & Development Office · \$3,000,000 · with A. Coville, K. Croke, E. Mvukiyehe]{.sub}]{.what}
+:::
+
+::: {.cv-row}
+[2015–2019]{.when}
+[**Lead PI**, Impact evaluation of UNICEF's Rapid Response to Movements of Population program [International Initiative for Impact Evaluation (3ie) · \$375,000 · plus IPA follow-up funding (2019)]{.sub}]{.what}
+:::
+
+::: {.cv-row}
+[2019]{.when}
+[**Best of UNICEF Research Award** (top 3 globally)]{.what}
+:::
+
+::: {.cv-row}
+[2022]{.when}
+[**Fulbright U.S. Scholar Award** (declined)]{.what}
+:::
+
+::: {.cv-row}
+[2009–2012]{.when}
+[**Trainee**, NIH Infectious Disease Epidemiology and Biodefense Training Grant]{.what}
+:::
+
+## Recent talks
+
+::: {.cv-row}
+[2026]{.when}
+[Ebola misinformation, trust, and preparedness at the edge of an outbreak with no vaccine: a population-based survey in Bukavu, DRC. [Invited seminar, AFREhealth Emergency Ebola Webinar Series]{.sub}]{.what}
+:::
+
+::: {.cv-row}
+[2026]{.when}
+[Effects of a community-driven WASH intervention on diarrhea, linear growth, and institutions. [Invited seminar, Inter-American Development Bank]{.sub}]{.what}
+:::
+
+::: {.cv-row}
+[2025]{.when}
+[Can WASH infrastructure, institutions, and behavior change reduce diarrhea and growth faltering? Evidence from an RCT in DR Congo. [Invited seminar, Harvard University]{.sub}]{.what}
+:::
+
+::: {.cv-row}
+[2024]{.when}
+[What happens when you provide a big push to rural WASH in DR Congo? [Invited presentation, World Bank Africa LEADS workshop, Cape Town]{.sub}]{.what}
+:::
+
+## Service
+
+- Strategic research advisor, [Research Initiative for Social Development](https://risd-drc.org/), Bukavu, DRC
+- Strategic research advisor, International Center for Advanced Research and Training (ICART), Panzi Hospital, Bukavu, DRC
+- Reviewer for *BMJ Global Health*, *Social Science & Medicine*, *World Development*, *PLOS Global Public Health*, *BMC Public Health*, *Globalization and Health*, *Population Health Metrics*, and others
+
+## Skills & languages
+
+**Software:** R, Stata, ArcGIS, Open Data Kit, SaTScan, GeoDa
+**Languages:** English (native), French (proficient), Italian (proficient), Spanish (basic)

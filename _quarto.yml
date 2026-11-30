@@ -1,0 +1,49 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - files/
+    - CNAME
+
+website:
+  title: "John Quattrochi"
+  description: "Global health, international development, and political economy — research on humanitarian assistance, WASH, conflict, and child survival."
+  # Change this once you decide on the final address (see README.md)
+  site-url: "https://jquattro.github.io"
+  favicon: files/favicon.svg
+  open-graph: true
+  page-navigation: false
+  navbar:
+    background: light
+    logo-alt: "John Quattrochi"
+    title: "John Quattrochi"
+    right:
+      - text: Research
+        href: research.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: CV
+        href: cv.qmd
+      - text: Tools
+        href: u5mr-bias.qmd
+  page-footer:
+    left: "© 2026 John Quattrochi"
+    right:
+      - icon: envelope
+        href: "mailto:john.quattrochi@georgetown.edu"
+        aria-label: Email
+      - icon: mortarboard
+        href: "https://scholar.google.com/citations?user=8uYpvT4AAAAJ&hl=en"
+        aria-label: Google Scholar
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles/light.scss, styles/common.scss]
+      dark: [cosmo, styles/dark.scss, styles/common.scss]
+    email-obfuscation: javascript
+    smooth-scroll: true
+    link-external-newwindow: true
+    link-external-icon: false
+    anchor-sections: false
+    title-block-banner: false

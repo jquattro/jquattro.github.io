@@ -1,0 +1,96 @@
+---
+pagetitle: "John Quattrochi"
+description: "Associate Professor of Global Health at Georgetown University. Research on humanitarian assistance, WASH, conflict, and child survival, with a focus on the Democratic Republic of Congo."
+page-layout: article
+---
+
+::: {.hero}
+
+::: {.hero-text}
+[Global health · Development · Political economy]{.eyebrow}
+
+[John Quattrochi]{.hero-name}
+
+[Associate Professor of Global Health, Georgetown University]{.hero-role}
+
+::: {.lead}
+I study interventions that improve the well-being of people affected by fragility, conflict, and violence, with a particular focus on the Democratic Republic of Congo. My work evaluates cash-like assistance; water, sanitation, and hygiene; support for survivors of sexual violence; health infrastructure; and public works programs, mostly through large field experiments.
+:::
+
+::: {.hero-links}
+<a class="primary" href="mailto:john.quattrochi@georgetown.edu"><i class="bi bi-envelope" aria-hidden="true"></i> Email</a>
+[<i class="bi bi-journal-text" aria-hidden="true"></i> Research](research.qmd)
+[<i class="bi bi-file-earmark-person" aria-hidden="true"></i> CV](cv.qmd)
+[<i class="bi bi-mortarboard" aria-hidden="true"></i> Google Scholar](https://scholar.google.com/citations?user=8uYpvT4AAAAJ&hl=en)
+:::
+:::
+
+::: {.glance}
+Currently
+: Associate Professor, Dept. of Global Health, Georgetown University
+: Director, MS in Global Health
+
+Fieldwork
+: DR Congo · The Gambia · Malawi · Uganda · Egypt
+
+Partners
+: World Bank · UNICEF · Panzi Hospital · IPA
+
+Training
+: Sc.D., Harvard · B.S. Economics, Penn (Wharton)
+:::
+
+:::
+
+## About
+
+I partner with international development actors including the World Bank, UNICEF, and Panzi Hospital, whose founder won the 2018 Nobel Peace Prize. I led a study of a humanitarian assistance program that was named one of the top three UNICEF-affiliated research projects in the world in 2019. My work has been funded by the National Institutes of Health, Innovations for Poverty Action, the International Initiative for Impact Evaluation (3ie), and the UK's Foreign, Commonwealth & Development Office, and published in *PLOS Medicine*, *PNAS Nexus*, *BMJ Global Health*, *World Development*, and *Economic Development and Cultural Change*, among other journals.
+
+Before Georgetown, I was a tenured Associate Professor of Public Health at Simmons University. I hold a doctorate in Global Health & Population from Harvard and a bachelor's in Economics from the University of Pennsylvania, and I was a Fulbright scholar in Entebbe, Uganda and a Rotary Ambassadorial Scholar in Naples, Italy. [More about my path →](cv.qmd)
+
+## Research themes
+
+::: {.cards}
+::: {.card-jq}
+#### Humanitarian aid & social protection
+Cash-like vouchers for displaced households, spillovers to host families, and public works programs.
+:::
+
+::: {.card-jq}
+#### Water, sanitation & hygiene
+A large community-driven WASH trial in rural DRC: infrastructure, governance, diarrhea, and child growth.
+:::
+
+::: {.card-jq}
+#### Conflict & sexual violence
+Empowerment and social-inclusion programs for survivors in eastern DRC; violence and voting.
+:::
+
+::: {.card-jq}
+#### Child survival & health systems
+Under-5 mortality measurement, health facility access, and the health-system effects of Ebola.
+:::
+:::
+
+## Selected publications
+
+::: {.pub}
+[[Effects of a community-driven water, sanitation, and hygiene intervention on diarrhea, child growth, and local institutions: a cluster-randomized controlled trial in rural DRC](https://doi.org/10.1371/journal.pmed.1004524)]{.pub-title}
+[**Quattrochi J**, Coville A, Mvukiyehe E, Dohou CJ, Bokasola YL, Croke K. *PLOS Medicine*, 2025.]{.pub-meta}
+:::
+
+::: {.pub}
+[[Temporary gains, lasting questions: experimental evidence on short- and medium-term impacts of public works in rural Egypt](https://doi.org/10.1086/744607)]{.pub-title}
+[Croke K, Mvukiyehe E, **Quattrochi J**. *Economic Development and Cultural Change*, 2026.]{.pub-meta}
+:::
+
+::: {.pub}
+[[Cash-like vouchers improve psychological well-being of vulnerable and displaced persons fleeing armed conflict](https://doi.org/10.1093/pnasnexus/pgac101)]{.pub-title}
+[**Quattrochi J**, Bisimwa G, van der Windt P, Voors M. *PNAS Nexus*, 2022.]{.pub-meta}
+:::
+
+[All publications →](research.qmd){.btn-jq}
+
+::: {.callout-jq}
+**Looking for the under-5 mortality bias tool?** The app that corrects HIV-related bias in indirect estimates of under-5 mortality is [here](u5mr-bias.qmd).
+:::
