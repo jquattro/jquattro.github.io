@@ -12,7 +12,7 @@ Personal academic website built with [Quarto](https://quarto.org) and hosted fre
 | `cv.qmd` | Bio and CV highlights |
 | `u5mr-bias.qmd` | Under-5 mortality bias app |
 | `files/` | PDFs (CV, papers) and the favicon |
-| `styles/` | Colors and fonts (`light.scss`, `dark.scss`, `common.scss`) |
+| `styles/site.scss` | The whole design: fonts (Archivo, IBM Plex Mono), black/white/orange colors, grid layout |
 
 Old WordPress addresses (`/research/`, `/bio-cv/`, `/bias/`) redirect to the new pages.
 

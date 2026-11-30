@@ -1,15 +1,18 @@
 ---
-title: "Correcting HIV bias in under-5 mortality estimates"
-subtitle: "A web app for demographers working with indirect (Brass-type) estimates"
+title: "U5MR bias app"
+subtitle: "Correcting HIV-related bias in indirect (Brass-type) estimates of under-5 mortality"
+pagetitle: "Correcting HIV bias in under-5 mortality estimates"
 aliases:
   - bias/index.html
 ---
+
+## The problem
 
 Indirect methods for estimating under-5 mortality assume that a mother's survival is independent of her children's. In populations affected by HIV/AIDS that assumption fails, because mothers who die of AIDS are more likely to have had children who also died, and those deaths go unreported. The result is that indirect estimates understate child mortality.
 
 This application lets users correct that bias in their own indirect estimates.
 
-[<i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> Open the app](https://johnquattrochi.shinyapps.io/hiv_childmort_bias_app/){.btn-jq}
+[Open the app](https://johnquattrochi.shinyapps.io/hiv_childmort_bias_app/){.btn-mono}
 
 ## Reference
 

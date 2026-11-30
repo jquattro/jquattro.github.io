@@ -4,7 +4,7 @@ aliases:
   - bio-cv/index.html
 ---
 
-[<i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> Download full CV (PDF)](files/cv_quattrochi.pdf){.btn-jq}
+[Download full CV (PDF)](files/cv_quattrochi.pdf){.btn-mono}
 
 ## How I got here
 
@@ -67,7 +67,7 @@ My non-academic jobs along the way: community organizer, waiter, sandwich-maker,
 
 ::: {.cv-row}
 [2018–2022]{.when}
-[**Co-PI**, Community-driven WASH cluster-randomized trial in rural DRC [UK Foreign, Commonwealth & Development Office · \$3,000,000 · with A. Coville, K. Croke, E. Mvukiyehe]{.sub}]{.what}
+[**Co-PI**, Community-driven WASH cluster-randomized trial in rural DRC [UK Department for International Development (now FCDO) · \$3,000,000 · with A. Coville, K. Croke, E. Mvukiyehe]{.sub}]{.what}
 :::
 
 ::: {.cv-row}

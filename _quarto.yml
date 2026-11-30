@@ -7,15 +7,13 @@ project:
 
 website:
   title: "John Quattrochi"
-  description: "Global health, international development, and political economy — research on humanitarian assistance, WASH, conflict, and child survival."
-  # Change this once you decide on the final address (see README.md)
+  description: "Global health, international development, and political economy: research on humanitarian assistance, WASH, conflict, and child survival."
   site-url: "https://jquattro.github.io"
   favicon: files/favicon.svg
   open-graph: true
   page-navigation: false
+  search: false
   navbar:
-    background: light
-    logo-alt: "John Quattrochi"
     title: "John Quattrochi"
     right:
       - text: Research
@@ -27,20 +25,16 @@ website:
       - text: Tools
         href: u5mr-bias.qmd
   page-footer:
-    left: "© 2026 John Quattrochi"
+    left: "John Quattrochi · Georgetown University"
     right:
-      - icon: envelope
+      - text: "Email"
         href: "mailto:john.quattrochi@georgetown.edu"
-        aria-label: Email
-      - icon: mortarboard
+      - text: "Google Scholar"
         href: "https://scholar.google.com/citations?user=8uYpvT4AAAAJ&hl=en"
-        aria-label: Google Scholar
 
 format:
   html:
-    theme:
-      light: [cosmo, styles/light.scss, styles/common.scss]
-      dark: [cosmo, styles/dark.scss, styles/common.scss]
+    theme: [default, styles/site.scss]
     email-obfuscation: javascript
     smooth-scroll: true
     link-external-newwindow: true
