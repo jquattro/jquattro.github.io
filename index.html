@@ -32,39 +32,19 @@ ul.task-list li input[type="checkbox"] {
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="site_libs/quarto-nav/headroom.min.js"></script>
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="site_libs/quarto-search/fuse.min.js"></script>
-<script src="site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="./">
 <link href="./files/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-18038207a4bfd50187eff2b2f0526436.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-650993d7bccf7f021e74d94adde5ef8f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-ba8efe5ba9449fea78d417ed54bb6197.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-650993d7bccf7f021e74d94adde5ef8f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-afb5829a18c27ff5c34151a7c541dda0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
-  "location": "navbar",
-  "copy-button": false,
-  "collapse-after": 3,
-  "panel-placement": "end",
-  "type": "overlay",
-  "limit": 50,
-  "keyboard-shortcut": [
-    "f",
-    "/",
-    "s"
-  ],
-  "show-item-context": false,
   "language": {
     "search-no-results-text": "No results",
     "search-matching-documents-text": "matching documents",
@@ -87,177 +67,7 @@ ul.task-list li input[type="checkbox"] {
 <meta property="og:site_name" content="John Quattrochi">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
-    const toggleBodyColorMode = (bsSheetEl) => {
-      const mode = bsSheetEl.getAttribute("data-mode");
-      const bodyEl = window.document.querySelector("body");
-      if (mode === "dark") {
-        bodyEl.classList.add("quarto-dark");
-        bodyEl.classList.remove("quarto-light");
-      } else {
-        bodyEl.classList.add("quarto-light");
-        bodyEl.classList.remove("quarto-dark");
-      }
-    }
-    const toggleBodyColorPrimary = () => {
-      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
-      if (bsSheetEl) {
-        toggleBodyColorMode(bsSheetEl);
-      }
-    }
-    const setColorSchemeToggle = (alternate) => {
-      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
-      for (let i=0; i < toggles.length; i++) {
-        const toggle = toggles[i];
-        if (toggle) {
-          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
-          if (alternate) {
-            toggle.classList.add("alternate");
-          } else {
-            toggle.classList.remove("alternate");
-          }
-        }
-      }
-    };
-    const toggleColorMode = (alternate) => {
-      // Switch the stylesheets
-      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
-      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
-      manageTransitions('#quarto-margin-sidebar .nav-link', false);
-      if (alternate) {
-        // note: dark is layered on light, we don't disable primary!
-        enableStylesheet(alternateStylesheets);
-        for (const sheetNode of alternateStylesheets) {
-          if (sheetNode.id === "quarto-bootstrap") {
-            toggleBodyColorMode(sheetNode);
-          }
-        }
-      } else {
-        disableStylesheet(alternateStylesheets);
-        enableStylesheet(primaryStylesheets)
-        toggleBodyColorPrimary();
-      }
-      manageTransitions('#quarto-margin-sidebar .nav-link', true);
-      // Switch the toggles
-      setColorSchemeToggle(alternate)
-    }
-    // Hack to workaround the fact that safari doesn't
-    // properly recolor the scrollbar when toggling (#1455).
-    // Not run on load: stylesheets are set before first paint there, and
-    // scrolling would undo the scroll to a URL fragment (#14973).
-    // The one pixel nudge keeps the reader where they were.
-    const refreshSafariScrollbar = () => {
-      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
-        manageTransitions("body", false);
-        const scrollY = window.scrollY;
-        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
-        setTimeout(() => {
-          window.scrollTo(0, scrollY);
-          manageTransitions("body", true);
-        }, 40);
-      }
-    }
-    const disableStylesheet = (stylesheets) => {
-      for (let i=0; i < stylesheets.length; i++) {
-        const stylesheet = stylesheets[i];
-        stylesheet.rel = 'disabled-stylesheet';
-      }
-    }
-    const enableStylesheet = (stylesheets) => {
-      for (let i=0; i < stylesheets.length; i++) {
-        const stylesheet = stylesheets[i];
-        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
-          stylesheet.rel = 'stylesheet';
-        }
-      }
-    }
-    const manageTransitions = (selector, allowTransitions) => {
-      const els = window.document.querySelectorAll(selector);
-      for (let i=0; i < els.length; i++) {
-        const el = els[i];
-        if (allowTransitions) {
-          el.classList.remove('notransition');
-        } else {
-          el.classList.add('notransition');
-        }
-      }
-    }
-    const isFileUrl = () => {
-      return window.location.protocol === 'file:';
-    }
-    const hasAlternateSentinel = () => {
-      let styleSentinel = getColorSchemeSentinel();
-      if (styleSentinel !== null) {
-        return styleSentinel === "alternate";
-      } else {
-        return false;
-      }
-    }
-    const setStyleSentinel = (alternate) => {
-      const value = alternate ? "alternate" : "default";
-      if (!isFileUrl()) {
-        window.localStorage.setItem("quarto-color-scheme", value);
-      } else {
-        localAlternateSentinel = value;
-      }
-    }
-    const getColorSchemeSentinel = () => {
-      if (!isFileUrl()) {
-        const storageValue = window.localStorage.getItem("quarto-color-scheme");
-        return storageValue != null ? storageValue : localAlternateSentinel;
-      } else {
-        return localAlternateSentinel;
-      }
-    }
-    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
-      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
-      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
-      let newTheme = '';
-      if(authorPrefersDark) {
-        newTheme = isAlternate ? baseTheme : alternateTheme;
-      } else {
-        newTheme = isAlternate ? alternateTheme : baseTheme;
-      }
-      const changeGiscusTheme = () => {
-        // From: https://github.com/giscus/giscus/issues/336
-        const sendMessage = (message) => {
-          const iframe = document.querySelector('iframe.giscus-frame');
-          if (!iframe) return;
-          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
-        }
-        sendMessage({
-          setConfig: {
-            theme: newTheme
-          }
-        });
-      }
-      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
-      if (isGiscussLoaded) {
-        changeGiscusTheme();
-      }
-    };
-    const authorPrefersDark = false;
-    const darkModeDefault = authorPrefersDark;
-      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
-      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
-    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
-    // Dark / light mode switch
-    window.quartoToggleColorScheme = () => {
-      // Read the current dark / light value
-      let toAlternate = !hasAlternateSentinel();
-      toggleColorMode(toAlternate);
-      refreshSafariScrollbar();
-      setStyleSentinel(toAlternate);
-      toggleGiscusIfUsed(toAlternate, darkModeDefault);
-      window.dispatchEvent(new Event('resize'));
-    };
-    // Switch to dark mode if need be
-    if (hasAlternateSentinel()) {
-      toggleColorMode(true);
-    } else {
-      toggleColorMode(false);
-    }
-  </script>
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -292,9 +102,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
-            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -309,68 +117,39 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-
-<div class="hero">
-<div class="hero-text">
-<p><span class="eyebrow">Global health · Development · Political economy</span></p>
-<p><span class="hero-name">John Quattrochi</span></p>
-<p><span class="hero-role">Associate Professor of Global Health, Georgetown University</span></p>
-<div class="lead">
-<p>I study interventions that improve the well-being of people affected by fragility, conflict, and violence, with a particular focus on the Democratic Republic of Congo. My work evaluates cash-like assistance; water, sanitation, and hygiene; support for survivors of sexual violence; health infrastructure; and public works programs, mostly through large field experiments.</p>
+<p><span class="giant">John <span class="second">Quattrochi</span></span></p>
+<div class="mast-bar">
+<div>
+<p>Associate Professor<br> Department of Global Health<br> Georgetown University<br> Washington, DC</p>
 </div>
-<div class="hero-links">
-<p><a class="primary" href="mailto:john.quattrochi@georgetown.edu"><i class="bi bi-envelope" aria-hidden="true"></i> Email</a> <a href="./research.html"><i class="bi bi-journal-text" aria-hidden="true"></i> Research</a> <a href="./cv.html"><i class="bi bi-file-earmark-person" aria-hidden="true"></i> CV</a> <a href="https://scholar.google.com/citations?user=8uYpvT4AAAAJ&amp;hl=en"><i class="bi bi-mortarboard" aria-hidden="true"></i> Google Scholar</a></p>
+<div>
+<div class="lede">
+<p>I run field experiments on what helps people living through conflict, displacement, and fragility, mostly in the Democratic Republic of Congo.</p>
 </div>
-</div>
-<div class="glance">
-<dl>
-<dt>Currently</dt>
-<dd>
-Associate Professor, Dept. of Global Health, Georgetown University
-</dd>
-<dt>Fieldwork</dt>
-<dd>
-DR Congo · The Gambia · Malawi · Uganda · Egypt
-</dd>
-<dt>Partners</dt>
-<dd>
-World Bank · UNICEF · Panzi Hospital · IPA
-</dd>
-<dt>Training</dt>
-<dd>
-Sc.D., Harvard · B.S. Economics, Penn (Wharton)
-</dd>
-</dl>
+<div class="mast-links">
+<p><a class="hot" href="mailto:john.quattrochi@georgetown.edu">Email</a><a href="files/cv_quattrochi.pdf">CV (PDF)</a><a href="./research.html">Publications</a><a href="https://scholar.google.com/citations?user=8uYpvT4AAAAJ&amp;hl=en">Google Scholar</a></p>
 </div>
 </div>
-<section id="about" class="level2">
-<h2 data-anchor-id="about">About</h2>
-<p>I partner with international development actors including the World Bank, UNICEF, and Panzi Hospital, whose founder won the 2018 Nobel Peace Prize. I led a study of a humanitarian assistance program that was named one of the top three UNICEF-affiliated research projects in the world in 2019. My work has been funded by the National Institutes of Health, Innovations for Poverty Action, the International Initiative for Impact Evaluation (3ie), and the UK’s Foreign, Commonwealth &amp; Development Office, and published in <em>PLOS Medicine</em>, <em>PNAS Nexus</em>, <em>BMJ Global Health</em>, <em>World Development</em>, and <em>Economic Development and Cultural Change</em>, among other journals.</p>
-<p>Before Georgetown, I was a tenured Associate Professor of Public Health at Simmons University. I hold a doctorate in Global Health &amp; Population from Harvard and a bachelor’s in Economics from the University of Pennsylvania, and I was a Fulbright scholar in Entebbe, Uganda and a Rotary Ambassadorial Scholar in Naples, Italy. <a href="./cv.html">More about my path →</a></p>
-</section>
-<section id="research-themes" class="level2">
-<h2 data-anchor-id="research-themes">Research themes</h2>
-<div class="cards">
-<section id="humanitarian-aid-social-protection" class="level4 card-jq">
-<h4 data-anchor-id="humanitarian-aid-social-protection">Humanitarian aid &amp; social protection</h4>
-<p>Cash-like vouchers for displaced households, spillovers to host families, and public works programs.</p>
-</section>
-<section id="water-sanitation-hygiene" class="level4 card-jq">
-<h4 data-anchor-id="water-sanitation-hygiene">Water, sanitation &amp; hygiene</h4>
-<p>A large community-driven WASH trial in rural DRC: infrastructure, governance, diarrhea, and child growth.</p>
-</section>
-<section id="conflict-sexual-violence" class="level4 card-jq">
-<h4 data-anchor-id="conflict-sexual-violence">Conflict &amp; sexual violence</h4>
-<p>Empowerment and social-inclusion programs for survivors in eastern DRC; violence and voting.</p>
-</section>
-<section id="child-survival-health-systems" class="level4 card-jq">
-<h4 data-anchor-id="child-survival-health-systems">Child survival &amp; health systems</h4>
-<p>Under-5 mortality measurement, health facility access, and the health-system effects of Ebola.</p>
-</section>
+</div>
+<section id="research" class="level2">
+<h2 data-anchor-id="research">Research</h2>
+<div class="themes">
+<div class="theme">
+<p><strong>Humanitarian aid &amp; social protection</strong> <span class="d">Cash-like vouchers for displaced households, spillovers to host families, public works.</span></p>
+</div>
+<div class="theme">
+<p><strong>Water, sanitation &amp; hygiene</strong> <span class="d">A community-driven WASH trial in rural DRC: infrastructure, governance, diarrhea, child growth.</span></p>
+</div>
+<div class="theme">
+<p><strong>Conflict &amp; sexual violence</strong> <span class="d">Support programs for survivors in eastern DRC. Violence and voting.</span></p>
+</div>
+<div class="theme">
+<p><strong>Child survival &amp; health systems</strong> <span class="d">Under-5 mortality measurement, distance to care, the health-system effects of Ebola.</span></p>
+</div>
 </div>
 </section>
-<section id="selected-publications" class="level2">
-<h2 data-anchor-id="selected-publications">Selected publications</h2>
+<section id="selected-papers" class="level2">
+<h2 data-anchor-id="selected-papers">Selected papers</h2>
 <div class="pub">
 <p><span class="pub-title"><a href="https://doi.org/10.1371/journal.pmed.1004524">Effects of a community-driven water, sanitation, and hygiene intervention on diarrhea, child growth, and local institutions: a cluster-randomized controlled trial in rural DRC</a></span> <span class="pub-meta"><strong>Quattrochi J</strong>, Coville A, Mvukiyehe E, Dohou CJ, Bokasola YL, Croke K. <em>PLOS Medicine</em>, 2025.</span></p>
 </div>
@@ -380,9 +159,14 @@ Sc.D., Harvard · B.S. Economics, Penn (Wharton)
 <div class="pub">
 <p><span class="pub-title"><a href="https://doi.org/10.1093/pnasnexus/pgac101">Cash-like vouchers improve psychological well-being of vulnerable and displaced persons fleeing armed conflict</a></span> <span class="pub-meta"><strong>Quattrochi J</strong>, Bisimwa G, van der Windt P, Voors M. <em>PNAS Nexus</em>, 2022.</span></p>
 </div>
-<p><a href="./research.html" class="btn-jq">All publications →</a></p>
-<div class="callout-jq">
-<p><strong>Looking for the under-5 mortality bias tool?</strong> The app that corrects HIV-related bias in indirect estimates of under-5 mortality is <a href="./u5mr-bias.html">here</a>.</p>
+<p><a href="./research.html" class="btn-mono">All publications</a></p>
+</section>
+<section id="about" class="level2">
+<h2 data-anchor-id="about">About</h2>
+<p>I partner with the World Bank, UNICEF, and Panzi Hospital, whose founder won the 2018 Nobel Peace Prize. A study I led of a humanitarian assistance program was named one of the top three UNICEF-affiliated research projects worldwide in 2019. My work has been funded by the NIH, Innovations for Poverty Action, 3ie, and the UK’s Department for International Development (now FCDO).</p>
+<p>Before Georgetown, I was a tenured Associate Professor of Public Health at Simmons University. I hold a doctorate in Global Health &amp; Population from Harvard and a B.S. in Economics from Penn, and was a Fulbright scholar in Entebbe, Uganda and a Rotary Ambassadorial Scholar in Naples, Italy. <a href="./cv.html">The longer version.</a></p>
+<div class="signal-block">
+<p>Need to correct HIV-related bias in indirect estimates of under-5 mortality? <a href="./u5mr-bias.html">Use the app.</a></p>
 </div>
 
 
@@ -391,54 +175,6 @@ Sc.D., Harvard · B.S. Economics, Penn (Wharton)
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
-    // Ensure there is a toggle, if there isn't float one in the top right
-    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const toggle = window.document.createElement('button');
-      toggle.type = "button";
-      toggle.setAttribute("role", "switch");
-      toggle.setAttribute("aria-checked", "false");
-      toggle.classList.add('top-right');
-      toggle.classList.add('quarto-color-scheme-toggle');
-      toggle.setAttribute("aria-label", "Toggle dark mode");
-      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
-      const i = window.document.createElement("i");
-      i.classList.add('bi');
-      toggle.appendChild(i);
-      // Put the toggle in a landmark of its own, so that landmark navigation
-      // can reach it.
-      //
-      // The container is always a fresh direct child of body, and the toggle is
-      // never moved into page furniture that the theme or the author controls.
-      // The toggle is positioned against the page, so any ancestor that
-      // establishes a containing block captures it: a positioned element or a
-      // grid for position: absolute, and transform, filter, will-change or
-      // contain for position: fixed. A direct child of body has none of these
-      // to inherit, and the shift when one appears is silent and visual.
-      //
-      // ARIA says a document should have at most one banner, and axe reports a
-      // duplicate whether or not the banners carry distinct labels. So use a
-      // header when the page has no banner yet, and a named region otherwise.
-      //
-      // A header is a banner wherever it sits, unless it is inside sectioning
-      // content, so this cannot just look at the children of body: a custom
-      // page layout wraps the title block header in a plain div. An explicit
-      // role="banner" always counts.
-      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
-      const hasBanner = Array.from(
-        window.document.querySelectorAll('header:not([role]), [role="banner"]')
-      ).some(function(el) {
-        return el.hasAttribute("role") || el.closest(sectioning) === null;
-      });
-      const container = window.document.createElement(hasBanner ? "div" : "header");
-      if (hasBanner) {
-        container.setAttribute("role", "region");
-        container.setAttribute("aria-label", "Toggle dark mode");
-      }
-      container.classList.add('quarto-color-scheme-toggle-container');
-      container.appendChild(toggle);
-      window.document.body.appendChild(container);
-    }
-    setColorSchemeToggle(hasAlternateSentinel())
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
@@ -934,24 +670,22 @@ Sc.D., Harvard · B.S. Economics, Penn (Wharton)
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 John Quattrochi</p>
+<p>John Quattrochi · Georgetown University</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
-    <li class="nav-item compact">
+    <li class="nav-item">
     <a class="nav-link" href="mailto:john.quattrochi@georgetown.edu">
-      <i class="bi bi-envelope" role="img" aria-label="Email">
-</i> 
-    </a>
+<p>Email</p>
+</a>
   </li>  
-    <li class="nav-item compact">
+    <li class="nav-item">
     <a class="nav-link" href="https://scholar.google.com/citations?user=8uYpvT4AAAAJ&amp;hl=en">
-      <i class="bi bi-mortarboard" role="img" aria-label="Google Scholar">
-</i> 
-    </a>
+<p>Google Scholar</p>
+</a>
   </li>  
 </ul>
     </div>
