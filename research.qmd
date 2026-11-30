@@ -80,8 +80,8 @@ the files/ folder and link them as files/your-file.pdf.
 ### 2020
 
 ::: {.pub}
-[[The effects of changes in distance to nearest health facility on under-5 mortality and health care utilization in rural Malawi, 1980–2000](https://doi.org/10.1186/s12913-020-05738-w)]{.pub-title}
-[**Quattrochi J**, Salomon JA, Hill K, Castro MC. *BMC Health Services Research* 20(1).]{.pub-meta}
+[[The effects of changes in distance to nearest health facility on under-5 mortality and health care utilization in rural Malawi, 1980–1998](https://doi.org/10.1186/s12913-020-05738-w)]{.pub-title}
+[**Quattrochi J**, Hill K, Salomon JA, Castro MC. *BMC Health Services Research* 20(1): 899.]{.pub-meta}
 [[Open access](https://doi.org/10.1186/s12913-020-05738-w)]{.pub-links}
 :::
 

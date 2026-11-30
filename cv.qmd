@@ -18,7 +18,7 @@ My non-academic jobs along the way: community organizer, waiter, sandwich-maker,
 
 ::: {.cv-row}
 [2026–]{.when}
-[**Associate Professor (tenure-line)**, Department of Global Health, Georgetown University [Director, MS in Global Health (2023–)]{.sub}]{.what}
+[**Associate Professor (tenure-line)**, Department of Global Health, Georgetown University [Director, MS in Global Health (2023–2026)]{.sub}]{.what}
 :::
 
 ::: {.cv-row}
@@ -28,7 +28,7 @@ My non-academic jobs along the way: community organizer, waiter, sandwich-maker,
 
 ::: {.cv-row}
 [2016–2022]{.when}
-[**Assistant Professor**, then tenured, Department of Public Health, Simmons University [Interim Director, MPH in Health Equity (2020–2022)]{.sub}]{.what}
+[**Assistant Professor**, Department of Public Health, Simmons University [Promoted to Associate Professor with tenure, effective July 2022 · Interim Director, MPH in Health Equity (2020–2022)]{.sub}]{.what}
 :::
 
 ::: {.cv-row}
