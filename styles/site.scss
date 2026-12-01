@@ -239,6 +239,7 @@ a.btn-mono {
   margin-top: 1rem;
 }
 a.btn-mono:hover { background: var(--signal); color: var(--ink); }
+a.btn-mono.btn-top { margin: 0.4rem 0 0.6rem; }
 
 // ---------- Home ----------
 .giant {

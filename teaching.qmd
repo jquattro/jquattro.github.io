@@ -1,6 +1,5 @@
 ---
 title: "Teaching"
-subtitle: "I design and teach graduate courses in epidemiology, trial methods, and global health."
 ---
 
 ## Georgetown University
