@@ -11,6 +11,7 @@ description: "Associate Professor of Global Health at Georgetown University. Res
 
 ::: {.side-links}
 <a class="hot" href="mailto:john.quattrochi@georgetown.edu">Email</a>
+[CV (webpage)](cv.qmd)
 [CV (PDF)](files/cv_quattrochi.pdf)
 [Google Scholar](https://scholar.google.com/citations?user=8uYpvT4AAAAJ&hl=en)
 :::

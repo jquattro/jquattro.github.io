@@ -111,13 +111,14 @@ main.content > #title-block-header { padding: 0; }
   font-variation-settings: "wdth" 62;
   font-stretch: 62%;
   text-transform: uppercase;
-  font-size: clamp(3.5rem, 11vw, 9.5rem);
-  line-height: 0.82;
+  font-size: clamp(2.4rem, 5.5vw, 4.25rem);
+  line-height: 0.9;
   letter-spacing: -0.01em;
   margin: 0;
-  padding-bottom: 1.25rem;
-  border-bottom: var(--rule);
+  padding-bottom: 0;
+  border-bottom: none;
 }
+main.content > section.level2:first-of-type { margin-top: 1.75rem; }
 #title-block-header .subtitle {
   font-family: var(--mono);
   font-size: 0.9rem;

@@ -1,6 +1,5 @@
 ---
 title: "Research"
-subtitle: "Publications and working papers. [Google Scholar](https://scholar.google.com/citations?user=8uYpvT4AAAAJ&hl=en) has citation counts."
 aliases:
   - research/index.html
 ---
@@ -14,13 +13,23 @@ the files/ folder and link them as files/your-file.pdf.
 ## Working papers
 
 ::: {.pub}
-[Indirect effects of humanitarian assistance: evidence from households hosting displaced persons in the Democratic Republic of Congo]{.pub-title}
-[**Quattrochi J**, van der Windt P, Voors M, Bisimwa G.]{.pub-meta}
+[Armed conflict, combatant identity, and incumbent support over time: evidence from three elections in the Democratic Republic of Congo]{.pub-title}
+[**Quattrochi J**. Revise and resubmit, *Journal of Peace Research*.]{.pub-meta}
 :::
 
 ::: {.pub}
-[Violence and voting: evidence from the 2006, 2011, and 2018 presidential elections in the Democratic Republic of Congo]{.pub-title}
-[**Quattrochi J**.]{.pub-meta}
+[Effects of mindfulness and self-regulation training on anxiety, depression, and PTSD: a randomised controlled trial in Ukraine]{.pub-title}
+[**Quattrochi J**, McCrimmon T, Hrudii M, Rozhdestvensky A, Wahid SS, Stanley EA. Revise and resubmit, *Lancet Regional Health – Europe*.]{.pub-meta}
+:::
+
+::: {.pub}
+[Ebola misinformation, trust, and preparedness in a large city at the edge of an outbreak: a population-based survey in Bukavu, Democratic Republic of the Congo]{.pub-title}
+[**Quattrochi J**\*, van der Windt P\*, Danieliute R, Do QT, Kandate E, Kuliumbwa E, Mirindi D, Mobula L, Andrews K, Voors M, Nachega JB. Submitted, *Lancet Global Health*. \*Joint first authors.]{.pub-meta}
+:::
+
+::: {.pub}
+[Indirect effects of humanitarian assistance: evidence from households hosting displaced persons in the Democratic Republic of Congo]{.pub-title}
+[**Quattrochi J**, van der Windt P, Voors M, Bisimwa G.]{.pub-meta}
 :::
 
 ## Journal articles
