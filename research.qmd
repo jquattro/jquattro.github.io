@@ -28,9 +28,9 @@ the files/ folder and link them as files/your-file.pdf.
 ### 2026
 
 ::: {.pub}
-[[Temporary gains, lasting questions: experimental evidence on short- and medium-term impacts of public works in rural Egypt](https://doi.org/10.1086/744607)]{.pub-title}
+[[Temporary gains, lasting questions: experimental evidence on short- and medium-term impacts of public works in rural Egypt](files/croke-mvukiyehe-quattrochi-2026-edcc.pdf)]{.pub-title}
 [Croke K, Mvukiyehe E, **Quattrochi J**. *Economic Development and Cultural Change*. Published online ahead of print, November 2026.]{.pub-meta}
-[[DOI](https://doi.org/10.1086/744607)]{.pub-links}
+[[PDF](files/croke-mvukiyehe-quattrochi-2026-edcc.pdf) [DOI](https://doi.org/10.1086/744607)]{.pub-links}
 :::
 
 ### 2025

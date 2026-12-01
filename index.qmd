@@ -17,35 +17,11 @@ description: "Associate Professor of Global Health at Georgetown University. Res
 :::
 
 ::: {.intro-text}
-::: {.lede}
-I am an Associate Professor of Global Health at [Georgetown University](https://www.georgetown.edu).
-:::
-
-My research focuses on interventions to improve the well-being of vulnerable populations affected by fragility, conflict, and violence, particularly in the Democratic Republic of Congo. I've studied cash-like vouchers; water, sanitation, and hygiene; social support; empowerment training; health infrastructure; public works programs; and Ebola and malaria.
+**I am an Associate Professor of Global Health at [Georgetown University](https://www.georgetown.edu).** My research focuses on interventions to improve the well-being of vulnerable populations affected by fragility, conflict, and violence, particularly in the Democratic Republic of Congo. I've studied cash-like vouchers; water, sanitation, and hygiene; social support; empowerment training; health infrastructure; public works programs; and Ebola and malaria.
 
 I partner with key international development actors including the World Bank, the United Nations Children's Fund (UNICEF), and Panzi Hospital, whose founder won the Nobel Peace Prize in 2018. I led a study of a humanitarian assistance program that was named one of the top three UNICEF-affiliated research projects in the world in 2019. My work has been funded by the National Institutes of Health (NIH), Innovations for Poverty Action (IPA), the International Initiative for Impact Evaluation (3ie), and the UK's Foreign, Commonwealth & Development Office (FCDO), and published in *PLOS Medicine*, *PNAS Nexus*, *BMJ Global Health*, and *World Development*, among other journals.
 
 Previously, I was a tenured Associate Professor of Public Health at Simmons University. I have a doctorate in Global Health & Population from Harvard University and a bachelor's in Economics from the University of Pennsylvania. I was a Fulbright scholar in Entebbe, Uganda and a Rotary Ambassadorial Scholar in Naples, Italy.
-:::
-:::
-
-## Research
-
-::: {.themes}
-::: {.theme}
-**Humanitarian aid & social protection** [Cash-like vouchers for displaced households, spillovers to host families, public works.]{.d}
-:::
-
-::: {.theme}
-**Water, sanitation & hygiene** [A community-driven WASH trial in rural DRC: infrastructure, governance, diarrhea, child growth.]{.d}
-:::
-
-::: {.theme}
-**Conflict & sexual violence** [Support programs for survivors in eastern DRC. Violence and voting.]{.d}
-:::
-
-::: {.theme}
-**Child survival & health systems** [Under-5 mortality measurement, distance to care, the health-system effects of Ebola.]{.d}
 :::
 :::
 
@@ -57,7 +33,7 @@ Previously, I was a tenured Associate Professor of Public Health at Simmons Univ
 :::
 
 ::: {.pub}
-[[Temporary gains, lasting questions: experimental evidence on short- and medium-term impacts of public works in rural Egypt](https://doi.org/10.1086/744607)]{.pub-title}
+[[Temporary gains, lasting questions: experimental evidence on short- and medium-term impacts of public works in rural Egypt](files/croke-mvukiyehe-quattrochi-2026-edcc.pdf)]{.pub-title}
 [Croke K, Mvukiyehe E, **Quattrochi J**. *Economic Development and Cultural Change*, 2026.]{.pub-meta}
 :::
 
