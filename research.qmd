@@ -23,8 +23,9 @@ the files/ folder and link them as files/your-file.pdf.
 :::
 
 ::: {.pub}
-[Ebola misinformation, trust, and preparedness in a large city at the edge of an outbreak: a population-based survey in Bukavu, Democratic Republic of the Congo]{.pub-title}
-[**Quattrochi J**\*, van der Windt P\*, Danieliute R, Do QT, Kandate E, Kuliumbwa E, Mirindi D, Mobula L, Andrews K, Voors M, Nachega JB. Submitted, *Lancet Global Health*. \*Joint first authors.]{.pub-meta}
+[[Ebola misinformation, trust, and preparedness in a large city at the edge of an outbreak: a population-based survey in Bukavu, Democratic Republic of Congo](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099927212012637537)]{.pub-title}
+[**Quattrochi J**\*, van der Windt P\*, Danieliute R, Do QT, Kandate E, Kuliumbwa E, Mirindi D, Mobula L, Andrews K, Voors M, Nachega JB. *World Bank Policy Research Working Paper* 11507, 2026. \*Joint first authors.]{.pub-meta}
+[[PDF](https://documents1.worldbank.org/curated/en/099927212012637537/pdf/IDU-7fe9d64f-7971-495a-a706-a15aa248e770.pdf) [World Bank](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099927212012637537)]{.pub-links}
 :::
 
 ::: {.pub}
